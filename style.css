@@ -739,9 +739,11 @@ textarea:focus-visible {
     }
 
     .navigation-list {
-        justify-content: flex-start;
-        gap: var(--spacing-xs);
-    }
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: var(--spacing-xs) var(--spacing-sm);
+    overflow: visible;
+}
 
     .nav-link {
         padding: var(--spacing-sm);
